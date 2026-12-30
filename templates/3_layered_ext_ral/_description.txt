@@ -1,0 +1,1 @@
+Layered + RAL: template 2 plus a register-bus agent, a register model, adapter, predictor and a register test
