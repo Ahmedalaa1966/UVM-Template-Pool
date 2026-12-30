@@ -1,0 +1,1 @@
+Layered: generic uvm_ext base library + one or more agents + model, scoreboard, virtual sequencer, tests and Makefile
